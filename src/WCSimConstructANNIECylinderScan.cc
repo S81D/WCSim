@@ -245,7 +245,6 @@ G4cout<< " placing logicWCPMT: "<< thepmtname<< " at " << atankcollection << G4e
 	G4RotationMatrix *WCTopCapRotation = new G4RotationMatrix();
 	WCTopCapRotation->rotateY(180.*deg);
 	pmt_rotation_matrices.push_back(WCTopCapRotation);
-	tilted_pmt_rotation_matrices.push_back(WCTopCapRotation);
 
 	G4cout <<"Size of pmt_rotation_matrices: "<<pmt_rotation_matrices.size()<<G4endl;
 
@@ -276,7 +275,7 @@ G4cout<< " placing logicWCPMT: "<< thepmtname<< " at " << atankcollection << G4e
 															logicWCBarrel,		//its mother volume
 															false,				//no boolean operations
 															PMTID,				//ID for this PMT (=channelkey in data)
-															true);				//check overlaps
+															true);				//check overlaps*/
 	}
 	pmt_position_file.close();
 
